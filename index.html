@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Galería profesional de tres pinturas famosas: La Mona Lisa, La Noche Estrellada y Guernica." />
+  <meta name="author" content="paquitho" />
+  <title>Tres Pinturas Famosas — Galería</title>
+  <style>
+    :root{
+      --bg:#f7f7f9; --card:#ffffff; --muted:#6b7280; --accent:#0f62fe;
+      --max-width:1000px; --radius:10px; --shadow:0 6px 18px rgba(15,22,39,0.08);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+      color:#0f1724;
+    }
+    *{box-sizing:border-box}
+    body{margin:0; background:var(--bg); -webkit-font-smoothing:antialiased;}
+    header{padding:28px 20px; border-bottom:1px solid rgba(15,22,39,0.04);}
+    .container{max-width:var(--max-width); margin:0 auto; padding:24px;}
+    .title-row{display:flex; align-items:center; justify-content:space-between; gap:12px;}
+    h1{margin:0; font-size:1.6rem;}
+    p.lead{margin:6px 0 0; color:var(--muted); font-size:0.95rem;}
+    main{padding:20px 0}
+    .grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:18px;}
+    .card{background:var(--card); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden; display:flex; flex-direction:column;}
+    .thumb{width:100%; height:200px; object-fit:cover; background:#e9ecef; display:block}
+    .card-body{padding:14px; display:flex; flex-direction:column; gap:8px}
+    .meta{font-size:0.85rem; color:var(--muted)}
+    .title{font-weight:600; font-size:1.05rem; margin:0}
+    .desc{font-size:0.92rem; color:#344054; margin:6px 0 0}
+    .tags{display:flex; gap:8px; flex-wrap:wrap; margin-top:8px}
+    .tag{background:#eef2ff; color:#0f62fe; padding:6px 8px; border-radius:999px; font-size:0.78rem}
+    footer{padding:24px 0; color:var(--muted); font-size:0.9rem; text-align:center}
+    .sr-only{position:absolute; left:-10000px; width:1px; height:1px; top:auto; overflow:hidden}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="title-row">
+        <div>
+          <h1>Tres Pinturas Famosas</h1>
+          <p class="lead">La Mona Lisa · La Noche Estrellada · Guernica</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section aria-labelledby="gal-title">
+        <h2 id="gal-title" class="sr-only">Galería principal</h2>
+
+        <div class="grid">
+
+          <article class="card" data-artist="leonardo da vinci" data-era="renacimiento" data-year="1503">
+            <img class="thumb" src="img/mona.jpg" width:300 alt="La Mona Lisa, Leonardo da Vinci" />
+            <div class="card-body">
+              <p class="meta">1503–1506 · Florencia</p>
+              <h3 class="title">La Mona Lisa</h3>
+              <p class="desc">Retrato en óleo sobre tabla por Leonardo da Vinci, famosa por su enigmática sonrisa y técnica sfumato.</p>
+              <div class="tags">
+                <span class="tag">Leonardo da Vinci</span>
+                <span class="tag">Renacimiento</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-artist="vincent van gogh" data-era="modernismo" data-year="1889">
+            <img class="thumb" src="img/noche.jpg" alt="La Noche Estrellada, Vincent van Gogh" />
+            <div class="card-body">
+              <p class="meta">1889 · Asylum de Saint-Rémy</p>
+              <h3 class="title">La Noche Estrellada</h3>
+              <p class="desc">Obra icónica de Van Gogh que muestra un cielo vibrante y curvas dinámicas, óleo sobre lienzo.</p>
+              <div class="tags">
+                <span class="tag">Vincent van Gogh</span>
+                <span class="tag">Postimpresionismo</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-artist="pablo picasso" data-era="modernismo" data-year="1937">
+            <img class="thumb" src="img/guernica.jpg" alt="Guernica, Pablo Picasso" />
+            <div class="card-body">
+              <p class="meta">1937 · París</p>
+              <h3 class="title">Guernica</h3>
+              <p class="desc">Gran mural en blanco y negro que denuncia los horrores de la guerra; símbolo del siglo XX.</p>
+              <div class="tags">
+                <span class="tag">Pablo Picasso</span>
+                <span class="tag">Cubismo</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <small> para mas imformación 6678-6734.</small>
+      <p>Autor: [NAHOMY ELIZABETH FLORES MARTINEZ]</p>
+    </div>
+  </footer>
+</body>
+</html>
